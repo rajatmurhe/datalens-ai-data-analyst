@@ -1,0 +1,18 @@
+[project]
+name = "datalens"
+version = "1.0.0"
+description = "AI-powered data analyst: upload CSVs, ask questions, get answers, charts and explanations."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "B008", "SIM108"]

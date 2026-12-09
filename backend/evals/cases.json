@@ -1,0 +1,71 @@
+[
+  {
+    "id": "highest_revenue_region",
+    "question": "Which region generated the highest revenue?",
+    "expect_answer": ["North"],
+    "expect_artifacts": ["sql", "chart"],
+    "expect_sql": ["region", "revenue"]
+  },
+  {
+    "id": "monthly_trend",
+    "question": "Show monthly sales trends.",
+    "expect_answer": ["2023-05|May 2023"],
+    "expect_artifacts": ["chart"],
+    "expect_chart_type": ["line", "area"]
+  },
+  {
+    "id": "underperforming_products",
+    "question": "Which products are underperforming?",
+    "expect_answer": ["Card Reader X|Scanner S1|Onboarding Pack|Receipt Printer"],
+    "expect_artifacts": ["sql"]
+  },
+  {
+    "id": "top_customers",
+    "question": "What are the top five customers?",
+    "expect_answer": ["Gringotts Group"],
+    "expect_artifacts": ["sql"],
+    "expect_sql": ["customer"]
+  },
+  {
+    "id": "generate_sql",
+    "question": "Generate SQL for this analysis.",
+    "follows": "top_customers",
+    "expect_answer": ["```sql", "GROUP BY|group by"]
+  },
+  {
+    "id": "anomalies",
+    "question": "Detect anomalies in the dataset.",
+    "expect_answer": ["O100777", "O104321"],
+    "expect_artifacts": ["anomalies"]
+  },
+  {
+    "id": "west_outage",
+    "question": "Were there any unusual drops in monthly revenue by region?",
+    "expect_answer": ["West", "Jul 2024|2024-07|July 2024"],
+    "expect_artifacts": ["anomalies"],
+    "llm_only": true
+  },
+  {
+    "id": "forecast",
+    "question": "Forecast revenue for the next 3 months",
+    "expect_answer": ["Jan 2025|January 2025|2025-01"],
+    "expect_artifacts": ["forecast", "chart"]
+  },
+  {
+    "id": "segment_join",
+    "question": "What is the revenue by customer segment?",
+    "expect_answer": ["Enterprise"],
+    "expect_sql": ["join"]
+  },
+  {
+    "id": "card_fraud",
+    "question": "Find suspicious card transactions",
+    "expect_answer": ["T80002|T80001|T80000|A017"],
+    "expect_artifacts": ["anomalies"]
+  },
+  {
+    "id": "data_quality",
+    "question": "Are there any data quality issues?",
+    "expect_answer": ["duplicat"]
+  }
+]

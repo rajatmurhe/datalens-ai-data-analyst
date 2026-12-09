@@ -1,0 +1,12 @@
+services:
+  datalens:
+    build: .
+    image: datalens:latest
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      LOG_JSON: "true"
+    restart: unless-stopped

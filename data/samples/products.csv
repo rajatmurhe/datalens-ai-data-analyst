@@ -1,0 +1,11 @@
+product,category,list_price,unit_cost
+Ledger Pro,Software,499.0,120.0
+Ledger Lite,Software,149.0,30.0
+InvoiceFlow,Software,299.0,70.0
+PayrollPlus,Software,399.0,110.0
+AuditKit,Services,1200.0,650.0
+Onboarding Pack,Services,800.0,420.0
+Data Migration,Services,2200.0,1300.0
+Scanner S1,Hardware,260.0,180.0
+Card Reader X,Hardware,89.0,52.0
+Receipt Printer,Hardware,180.0,120.0

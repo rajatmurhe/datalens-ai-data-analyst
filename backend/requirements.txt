@@ -1,0 +1,10 @@
+anthropic==2.18.0
+duckdb==2.0.1
+fastapi==0.165.2
+uvicorn[standard]==0.56.0
+pandas==3.1.2
+numpy==2.4.6
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-multipart==0.0.34
+openai==3.66.0
