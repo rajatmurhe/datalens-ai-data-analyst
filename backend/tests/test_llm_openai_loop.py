@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from types import SimpleNamespace as NS
 
-import httpx
+import httpx2 as httpx  # the HTTP library the openai SDK depends on
 import openai
 import pytest
 
